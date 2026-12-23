@@ -41,10 +41,3 @@ Agent pipeline, 48 essays with valid scores in all three conditions:
 - Agreement was weak in all conditions, and the model scored well below the human raters.
 - The single-call comparison is incomplete: only condition A has been evaluated (QWK 0.118, MAE 1.023, 142 essays).
 
-## Limitations
-
-The results come from one small model, one prompt wording and a small exploratory sample. The public dataset may have been part of the model's pretraining data. Intervals are not corrected for multiple comparisons.
-
-## AI assistance
-
-AI tools (ChatGPT and Claude) were used to convert the rubric to JSON and to help with code and documentation.
